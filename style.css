@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+
+/*determina valores no documento todo*/
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /*determinando o tamanho da caixa*/
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+body {
+    /*ajustando a posição das coisas dentro do formullario*/
+    display: flex;
+    /*ativa o flexbox*/
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /*100vh e exatamente o tamanho da tela*/
+    background-image: url(./imagens/bolodepote.jpg);
+    /*./ obrigatorio por que o . seria "na pasta" sempre achar o endereço*/
+    background-size: cover;
+    background-position: center;
+}
+
+.conteiner {
+    /*tamanho geral da caixa, cor da caixa, definindo a borada tanto a cor e o tamanho, arrendondamento, a cor das palavras, espaçamento das bordas, a cor da caixa e embaça a caixa do formulario*/
+    width: 420px;
+    background-image: url(./imagens/bolodepote.jpg);
+    background-color: transparent;
+    border-radius: 10px;
+    color: #f12222;
+    padding: 30px 40px;
+   
+    /*cor na caixa*/
+    backdrop-filter: blur(2px);
+}
+
+.conteiner h1 {
+    text-align: center;
+    font-size: 2em;
+}
+
+.caixa-botao {
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;
+    /* muda a posição do elemento de acordo com a minha necessidade*/
+
+}
+
+.caixa-botao input {
+    /*largura da caixa onde ce escreve, altura caixas, cor da caixa, tamanho da borda ao redor, solid e pra aparecer a borda, p espaçamento das bordas*/
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid;
+    border-radius: 40px;
+    outline: none;
+    color: #ffffff;
+    padding: 20px 45px 20px 20px;
+
+}
+
+.caixa-botao input::placeholder {
+    color: #f8f8f8;
+}
+
+.caixa-botao i {
+    /*moveu os icones, moveu para e esquerda, moveu para baixo e definiu o tamanho*/
+    position: absolute;
+    /*coloca na mesma linha*/
+    right: 20px;
+    top: 25%;
+    font-size: 20px;
+}
+
+.lembrar-senha {
+    /*ativa o flexbox e ajusta para que o que tem debtro fique uniforme com a caixa*/
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.lembrar-senha label input {
+    /*espaçamento na caixa de lembrar senha e muda a cor dela depois de selecionada*/
+    margin-right: 5px;
+    accent-color: #fff;
+}
+
+.lembrar-senha a {
+    /*decoratios tira a linha de baixo da palavra*/
+    text-decoration: none;
+    color: #fff;
+}
+
+.lembrar-senha a:hover {
+    /*ao colocar o mouse em cima da palavra aparece uma linha*/
+    text-decoration: underline;
+}
+
+.login {
+    /*largura da caixa onde enta o login, altura, a cor do fundo, retirar a borda, arredondando a borda, tamanho da palavra login, cor da palavra, a grossura da palavra,e a sombra das palavras, margem para separar das palavras de cima e muda a seta do mouse para uma mão*/
+    width: 100%;
+    height: 50px;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #fc3939;
+    font-weight: 600;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.login:hover {
+    /* "hover" muda ao possicionar o mouse em cima, cor do fundo, tamanho da borda, coloca umma animação no botao, a caixa fica transparente*/
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 2);
+    color: #ffffff;
+    transition: 0.5s;
+}
+
+.registro {
+    /*mudamos a fonte, alinhei ao centro e coloquei margem de cima e embaixo*/
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.registro a {
+    /*retirei a decoração, mudei a cor da palavra e aumentei a grossura da palavra*/
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+
+}
+
+.registro a:hover {/*ao colocar o mouse por cima aparece a barra em baixo da palavra*/
+    text-decoration: underline;
+}
